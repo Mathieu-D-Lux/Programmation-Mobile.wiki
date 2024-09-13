@@ -1,1 +1,1 @@
-# Bienvenue sur le wiki du projet de Programmation de Plateformes Mobiles
+# Bienvenue sur le wiki de notre projet de Plateformes Mobiles
