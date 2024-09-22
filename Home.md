@@ -20,7 +20,7 @@ En groupe, j'ai tendance à préférer gérer le projet pour savoir et comprendr
 
 
 ---
-### [DUQUENOY Mathieu]{https://github.com/Luxioos}
+### [DUQUENOY Mathieu](https://github.com/Luxioos)
 
 1. Compétences : 
 - **Java** 
