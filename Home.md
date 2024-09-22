@@ -20,4 +20,24 @@ En groupe, j'ai tendance à préférer gérer le projet pour savoir et comprendr
 
 
 ---
-### DUQUENOY Mathieu
+### [DUQUENOY Mathieu]{https://github.com/Luxioos}
+
+1. Compétences : 
+- **Java** 
+- Web (HTML, CSS, JS et un peu de PHP)
+- **Bases de données** SQL (Postgresql) et NoSQL (MongoDB).
+2. Expérience : 
+- Stage de développement d'une application d'extraction de données avec Java (et swing) 
+- Divers projets scolaire (site web lié à une base de donnée, réalisation d'un tableur basique avec java, et site web avec java)
+
+3. Objectifs personnels
+
+Ce que j'attends de ce projet est principalement de découvrir comment on développe une application mobile du début à la fin, ce que je n'ai jamais fait étant donné que je n'ai pas d'expérience en programmation mobile. Que cette application me plaise ou non au final, j'espère avoir l'expérience nécessaire à la fin de ce projet pour faire une application par moi même.
+
+4. Moyens de communication privilégiés
+
+Mon moyen de communication privilégié est discord étant donné que j'y ai accès quasiment tout le temps, et par sa facilité d'utilisation et les fonctionnalités. Moodle n'est pas très privilégié pour moi, car je ne serai pas au courant rapidement de nouveaux messages, mais Messenger peut aller. 
+
+5. Caractéristique ou spécialité pour le travail en équipe
+
+Au sein d'une équipe, j'aime bien quand le travail est bien divisé entre les membres, car sinon, on ne sait pas trop où on va, ou juste certaines personnes. Je n'impose rien aux autres, mais leur fait des remarques ou des conseils si je juge celà un minimum important. 
