@@ -98,7 +98,11 @@ Voici deux personas possible correspondant à notre application :
 
 ## Flux d'utilisation
 
+![Flux d'utilisation](https://github.com/user-attachments/assets/caa59d69-ecbd-45b3-b550-895745fd7d14)
+
 ## Croquis
 
 
 ## Prototype fil de fer
+
+![Prototype fil de fer](https://github.com/user-attachments/assets/efea29fb-be08-4a1c-a7db-31be9b960516)
