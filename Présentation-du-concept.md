@@ -65,7 +65,7 @@ Voici deux personas possible correspondant à notre application :
 - **Objectifs** :
     
     - Optimiser son temps
-    - Veut recevoir des notifications sur le prochain trajet à prendre correspondant à sn cours
+    - Veut recevoir des notifications sur le prochain trajet à prendre correspondant à son cours
     - être serein
 
 ### Persona 2 : **Jean Pierrot**
