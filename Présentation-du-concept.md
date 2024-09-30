@@ -120,4 +120,4 @@ Voici deux personas possible correspondant à notre application :
 
 ## Prototype fil de fer
 
-![Prototype fil de fer](https://github.com/user-attachments/assets/efea29fb-be08-4a1c-a7db-31be9b960516)
+![Prototype fil de fer](https://github.com/user-attachments/assets/f41c6fa8-0321-48a9-974d-95db106b76f2)
