@@ -98,7 +98,7 @@ Voici deux personas possible correspondant à notre application :
 
 ## Flux d'utilisation
 
-![Flux d'utilisation](https://github.com/user-attachments/assets/caa59d69-ecbd-45b3-b550-895745fd7d14)
+![Flux d'utilisation](https://github.com/user-attachments/assets/23beb2d7-4b99-4c3e-811a-8781aca3d1fe)
 
 ## Croquis
 
