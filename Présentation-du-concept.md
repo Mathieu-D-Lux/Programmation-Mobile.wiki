@@ -110,13 +110,13 @@ Voici deux personas possible correspondant à notre application :
 
 ## Croquis
 
-# Premier croquis
+### Premier croquis
 
-![Croquis 1](https://github.com/user-attachments/assets/80de8e34-d120-4659-a73b-3c0138d8bfdf)
+![Croquis 1](https://github.com/user-attachments/assets/385c85b5-5352-4784-83f3-80c547c3044a)
 
-# Second croquis
+### Second croquis
 
-![Croquis 2](https://github.com/user-attachments/assets/7634a919-5266-44b0-80d4-656177bc7714)
+![Croquis 2](https://github.com/user-attachments/assets/da85111f-e53b-42c2-86b4-9730492f01a9)
 
 ## Prototype fil de fer
 
