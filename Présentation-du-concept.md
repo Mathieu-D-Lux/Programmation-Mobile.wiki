@@ -2,8 +2,16 @@
 
 ## Concept général  
 
+Notre application permet de ne plus avoir à se préoccuper de l'heure à laquelle passe le bus ou à quel arrêt par exemple. Elle évite donc tout stress lié à l'espoir de ne pas rater le bus. Il suffit de créer son profil personnalisé avec un emploi du temps que ce soit cours, travail ou rendez-vous et un moyen de transport et l'application s'occupe du reste. Les objectifs principaux sont d'optimiser les trajets quotidiens de l'utilisateur, gagner du temps et centraliser toutes les informations liées aux trajets. L'application est innovante de par sa capacité à s'adapter à l'utilisateur et son interactivité via les notifications. Elle résous des problèmes de perte de temps et de stress. 
 
 ## Caractéristiques principales (fonctionnalités)
+
+- Planification intelligente des trajets,
+- Prise en compte de l'emploi du temps entré par l'utilisateur,
+- Création d'un profil personnalisé adapté,
+- Système de notifications pour prévenir l'utilisateur,
+- Intégration d'une API similaire à Google Maps pour accéder aux informations sur les transports,
+- Utilise la géolocalisation pour trouver les itinéraires.
 
 ## Existant, conccurrence, compétition
 
