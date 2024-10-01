@@ -15,7 +15,9 @@ Notre application permet de ne plus avoir à se préoccuper de l'heure à laquel
 
 ## Existant, conccurrence, compétition
 
+Il y a déjà plusieurs applications permettant de planifier un trajet futur, mais la plupart ne possèdent pas d'emploi du temps associé avec des alertes adéquates, or il est possible de faire celà avec google map associé avec l'intégration de google calendar.
 
+Voici les différentes applications / sites existants ressemblant à notre application :
 
 #### Google map (+ google calendar)
 
