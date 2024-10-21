@@ -1,6 +1,6 @@
-## Fonctionnalités implémentées
+# Fonctionnalités implémentées
 
-# Interface
+## Interface
 
 * Page de bienvenue
 * Page pour demander le nom de l'utilisateur
@@ -13,7 +13,7 @@
 * Partie inférieure avec une barre de navigation entre les différentes pages
 
 
-## Fonctionnalités à implémenter
+# Fonctionnalités à implémenter
 
 * Sauvegarder le nom de l'utilisateur
 * Activer / Désactiver la localisation
