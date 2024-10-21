@@ -25,3 +25,7 @@
 * Activer / Désactiver les notifications dans les paramètres
 * Thème, couleurs et polices de l'application
 * Pouvoir actualiser dans la barre supérieure de l'application
+* Voir les trajets proposés après avoir complété la page d'ajout d'un trajet
+* Ajouter un trajet choisi
+* Recevoir une notification de l'application
+* Afficher le prochain trajet prévu sur la page d'accueil
