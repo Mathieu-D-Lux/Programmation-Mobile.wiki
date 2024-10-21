@@ -19,5 +19,8 @@
 # Fonctionnalités à implémenter
 
 * Sauvegarder le nom de l'utilisateur
-* Activer / Désactiver la localisation
+* Activer / Désactiver la localisation dans les paramètres
 * Après avoir sélectionné une date, faire apparaître un bouton qui mène à la page d'ajout d'un trajet avec la date sauvegardée
+* Interface de la page de paramètres
+* Activer / Désactiver les notifications dans les paramètres
+* Thème, couleurs et polices de l'application
