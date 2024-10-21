@@ -1,5 +1,11 @@
 # Informations sur l'environnement et l'application
 
+* Type d'appareil utilisé pour tester l'application: **émulateur** Android **Medium Phone API 35**
+* Taille de l'écran: 1080 x 2400 px / 412 x 915 dp
+* Densité de l'écran: 420 dpi
+* Architecture ABI: x86_64
+* RAM: 2048 MB
+
 # Modifications par rapport à la présentation du concept
 
 ## Changements mineurs
