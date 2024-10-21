@@ -24,3 +24,4 @@
 * Interface de la page de paramètres
 * Activer / Désactiver les notifications dans les paramètres
 * Thème, couleurs et polices de l'application
+* Pouvoir actualiser dans la barre supérieure de l'application
