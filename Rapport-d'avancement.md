@@ -12,6 +12,9 @@
 * Partie supérieure avec le logo et le nom de l'application à chaque page
 * Partie inférieure avec une barre de navigation entre les différentes pages
 
+## Navigation
+
+* Naviguer entre les différentes pages à l'aide de la barre de navigation
 
 # Fonctionnalités à implémenter
 
