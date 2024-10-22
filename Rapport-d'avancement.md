@@ -20,6 +20,7 @@
 
 * Sauvegarder le nom de l'utilisateur
 * Activer / Désactiver la localisation dans les paramètres
+* Voir les trajets prévus dans l'agenda
 * Après avoir sélectionné une date, faire apparaître un bouton qui mène à la page d'ajout d'un trajet avec la date sauvegardée
 * Interface de la page de paramètres
 * Activer / Désactiver les notifications dans les paramètres
@@ -27,5 +28,6 @@
 * Pouvoir actualiser dans la barre supérieure de l'application
 * Voir les trajets proposés après avoir complété la page d'ajout d'un trajet
 * Ajouter un trajet choisi
+* Fréquence des trajets
 * Recevoir une notification de l'application
 * Afficher le prochain trajet prévu sur la page d'accueil
