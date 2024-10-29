@@ -18,6 +18,7 @@
 
 # Fonctionnalités à implémenter
 
+* Adapter l'application à un téléphone
 * Sauvegarder le nom de l'utilisateur entré au lancement
 * Demander les autorisations de localisation et de notifications au moment où l'application en aura besoin, et non au lancement
 * Activer / Désactiver la localisation dans les paramètres
