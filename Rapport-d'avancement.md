@@ -5,7 +5,7 @@
 * Page de bienvenue
 * Page pour demander le nom de l'utilisateur
 * Page de sélection du moyen de transport le plus fréquemment utilisé par l'utilisateur
-* Page de demande d'activation de la localisation
+* Page de demande d'activation de la localisation (mettre ailleurs)
 * Page d'accueil
 * Page d'ajout d'un trajet
 * Page de l'emploi du temps
@@ -18,16 +18,19 @@
 
 # Fonctionnalités à implémenter
 
-* Sauvegarder le nom de l'utilisateur
+* Sauvegarder le nom de l'utilisateur entré au lancement
+* Demander les autorisations de localisation et de notifications au moment où l'application en aura besoin, et non au lancement
 * Activer / Désactiver la localisation dans les paramètres
-* Voir les trajets prévus dans l'agenda
-* Après avoir sélectionné une date, faire apparaître un bouton qui mène à la page d'ajout d'un trajet avec la date sauvegardée
-* Interface de la page de paramètres
 * Activer / Désactiver les notifications dans les paramètres
-* Thème, couleurs et polices de l'application
+* Interface de la page de paramètres (nom de l'utilisateur, lieu de travail ou d'études par défaut, autorisations, ...)
+* Implémenter directement un calendrier dans la page Agenda et possible de sélectionner une date
+* Après avoir sélectionné une date, faire apparaître un bouton + qui mène à la page d'ajout d'un trajet avec la date sauvegardée
+* Mettre en valeur les jours de l'agenda où il y a des événements
 * Pouvoir actualiser dans la barre supérieure de l'application
 * Voir les trajets proposés après avoir complété la page d'ajout d'un trajet
-* Ajouter un trajet choisi
+* Ajouter un trajet choisi (possible de demander les autorisations à ce moment là)
 * Fréquence des trajets
-* Recevoir une notification de l'application
+* Recevoir une notification de l'application 30 minutes ou 1 heure avant l'heure de départ calculée par l'API
 * Afficher le prochain trajet prévu sur la page d'accueil
+* Thème, couleurs et polices de l'application
+* Les informations pour chaque trajet (générées par une API) sont affichées dès l'ajout si possible. Si cela consomme trop de requêtes, faire seulement les trajets de la semaine qui suit ou du mois actuel.
