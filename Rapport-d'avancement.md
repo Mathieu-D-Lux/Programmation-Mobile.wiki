@@ -10,7 +10,11 @@
 * Page d'ajout d'un trajet
 * Page de l'emploi du temps
 * Partie supérieure avec le logo et le nom de l'application à chaque page
-* Partie inférieure avec une barre de navigation entre les différentes pages
+* Partie inférieure avec une barre de navigation entre les différentes pages*
+* Sauvegarder le nom de l'utilisateur entré au lancement
+* Demander les autorisations de localisation au moment d'ouverture de la page "Ajouter un trajet"
+* Interface de la page de paramètres (nom de l'utilisateur, lieu de travail ou d'études par défaut, ...)
+* Auto-complétion avec Google API Places lors de l'entrée utilisateur d'une adresse dans les paramètres ou dans la page "Ajouter un trajet"
 
 ## Navigation
 
@@ -18,11 +22,8 @@
 
 # Fonctionnalités à implémenter
 
-* Sauvegarder le nom de l'utilisateur entré au lancement
-* Demander les autorisations de localisation et de notifications au moment où l'application en aura besoin, et non au lancement
-* Activer / Désactiver la localisation dans les paramètres
-* Activer / Désactiver les notifications dans les paramètres
-* Interface de la page de paramètres (nom de l'utilisateur, lieu de travail ou d'études par défaut, autorisations, ...)
+* Demande d'autorisation des notifications au moment où l'application en aura besoin, et non au lancement
+* Modifications des autorisations dans les paramètres, redirection vers les paramètres système de l'application
 * Implémenter directement un calendrier dans la page Agenda et possible de sélectionner une date
 * Après avoir sélectionné une date, faire apparaître un bouton + qui mène à la page d'ajout d'un trajet avec la date sauvegardée
 * Mettre en valeur les jours de l'agenda où il y a des événements
