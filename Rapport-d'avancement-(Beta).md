@@ -46,4 +46,16 @@
 
 # Scénario de test de notre application
 
+* Entrer son nom
+* Entrer son mode de transport
+* Aller sur la page d'ajout d'un trajet
+* Entrer les informations d'un trajet et l'ajouter
+* Aller voir dans l'agenda à la date entré avant
+* Aller voir dans la page d'accueil si il s'affiche et avec les informations associées
+* Aller modifier son nom d'utilisateur dans les paramètres 
+* Modifier l'adresse de destination "par défaut" comme l'UQAC par exemple
+* Retourner sur la page d'ajout d'un trajet
+* Ajouter un nouveau trajet et utiliser l'adresse de destination par défaut (déjà affichée ou check à cliquer pour la choisir)
+* Aller voir dans l'agenda puis sur la page d'accueil pour voir si le trajet est bien ajouté
+
 # Questions pour les testeurs de notre application
