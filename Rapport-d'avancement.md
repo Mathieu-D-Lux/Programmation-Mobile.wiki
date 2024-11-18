@@ -10,7 +10,7 @@
 * Page d'ajout d'un trajet
 * Page de l'emploi du temps
 * Partie supérieure avec le logo et le nom de l'application à chaque page
-* Partie inférieure avec une barre de navigation entre les différentes pages*
+* Partie inférieure avec une barre de navigation entre les différentes pages
 
 ## Navigation
 
