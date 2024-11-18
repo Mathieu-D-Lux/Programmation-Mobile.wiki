@@ -15,6 +15,7 @@
 ## Navigation
 
 * Naviguer entre les différentes pages à l'aide de la barre de navigation
+* Boutons "Voir les trajets" et "Ajouter" qui mènent à d'autres pages
 
 # Fonctionnalités à implémenter
 
