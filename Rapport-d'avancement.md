@@ -11,10 +11,6 @@
 * Page de l'emploi du temps
 * Partie supérieure avec le logo et le nom de l'application à chaque page
 * Partie inférieure avec une barre de navigation entre les différentes pages*
-* Sauvegarder le nom de l'utilisateur entré au lancement
-* Demander les autorisations de localisation au moment d'ouverture de la page "Ajouter un trajet"
-* Interface de la page de paramètres (nom de l'utilisateur, lieu de travail ou d'études par défaut, ...)
-* Auto-complétion avec Google API Places lors de l'entrée utilisateur d'une adresse dans les paramètres ou dans la page "Ajouter un trajet"
 
 ## Navigation
 
@@ -35,3 +31,7 @@
 * Afficher le prochain trajet prévu sur la page d'accueil
 * Thème, couleurs et polices de l'application
 * Les informations pour chaque trajet (générées par une API) sont affichées dès l'ajout si possible. Si cela consomme trop de requêtes, faire seulement les trajets de la semaine qui suit ou du mois actuel.
+* Auto-complétion avec Google API Places lors de l'entrée utilisateur d'une adresse dans les paramètres ou dans la page "Ajouter un trajet"
+* Interface de la page de paramètres (nom de l'utilisateur, lieu de travail ou d'études par défaut, ...)
+* Demander les autorisations de localisation au moment d'ouverture de la page "Ajouter un trajet"
+* Sauvegarder le nom de l'utilisateur entré au lancement
