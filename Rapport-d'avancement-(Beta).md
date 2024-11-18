@@ -25,6 +25,9 @@
 * Implémenter un calendrier journalier dans la page Agenda 
 * Afficher un trajet ajouté dans l'agenda
 * Les informations pour chaque trajet (récupérées par une API) sont affichées dès l'ajout. Si cela consomme trop de requêtes, récupérer les informations de tous les trajets d'une semaine ou d'un mois par exemple
+* Récupérer les informations sur un trajet selon le mode de transport entré
+* Proposer plusieurs trajets possibles
+* Afficher toutes les informations nécessaires sur les trajets visibles sur la page d'accueil
 
 # Fonctionnalités à implémenter
 
@@ -35,10 +38,7 @@
 * Pouvoir actualiser dans la barre supérieure de l'application (?)
 * Recevoir une notification de l'application 30 minutes ou 1 heure avant l'heure de départ calculée par l'API
 * Thème, couleurs et polices de l'application
-* Afficher toutes les informations nécessaires sur les trajets visibles sur la page d'accueil
 * Gérer les fréquences du trajet ajouté à l'agenda (quotidien, hebdomadaire, mensuel)
-* Récupérer les informations sur un trajet selon le mode de transport entré
-* Pourquoi pas proposer plusieurs trajets au moment d'en ajouter un
 
 # Évolutions du projet depuis la présentation du concept
 
