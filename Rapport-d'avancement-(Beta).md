@@ -28,6 +28,8 @@
 * Récupérer les informations sur un trajet selon le mode de transport entré
 * Proposer plusieurs trajets possibles
 * Afficher toutes les informations nécessaires sur les trajets visibles sur la page d'accueil
+* Propositions de différents itinéraires au moment de la recherche
+* Ajout de l'itinéraire sélectionné dans l'agenda et sur la page d'accueil
 
 # Fonctionnalités à implémenter
 
@@ -39,23 +41,38 @@
 * Recevoir une notification de l'application 30 minutes ou 1 heure avant l'heure de départ calculée par l'API
 * Thème, couleurs et polices de l'application
 * Gérer les fréquences du trajet ajouté à l'agenda (quotidien, hebdomadaire, mensuel)
+* Pouvoir filtrer les itinéraires proposés par la durée, la distance, etc...
 
 # Évolutions du projet depuis la présentation du concept
 
+* Plusieurs choix d'itinéraires au moment de l'ajout d'un trajet
+* Définition d'une adresse de destination par défaut
+* Affichage de l'agenda sous forme de calendrier journalier
+
 # Évolutions du projet depuis la version Alpha
+
+* Plusieurs choix d'itinéraires au moment de l'ajout d'un trajet
+* Affichage de l'agenda sous forme de calendrier journalier
 
 # Scénario de test de notre application
 
 1. Entrer son nom
 2. Entrer son mode de transport
 3. Aller sur la page d'ajout d'un trajet
-4. Entrer les informations d'un trajet et l'ajouter
-5. Aller voir dans l'agenda à la date entré avant
-6. Aller voir dans la page d'accueil si il s'affiche et avec les informations associées
-7. Aller modifier son nom d'utilisateur dans les paramètres 
-8. Modifier l'adresse de destination "par défaut" comme l'UQAC par exemple
-9. Retourner sur la page d'ajout d'un trajet
-10. Ajouter un nouveau trajet et utiliser l'adresse de destination par défaut (déjà affichée ou check à cliquer pour la choisir)
-11. Aller voir dans l'agenda puis sur la page d'accueil pour voir si le trajet est bien ajouté
+4. Accepter les autorisations de localisation
+5. Entrer les informations d'un trajet et l'ajouter
+6. Aller voir dans l'agenda à la date entré avant
+7. Aller voir dans la page d'accueil si il s'affiche et avec les informations associées
+8. Aller modifier son nom d'utilisateur dans les paramètres 
+9. Modifier l'adresse de destination "par défaut" comme l'UQAC par exemple
+10. Retourner sur la page d'ajout d'un trajet
+11. Ajouter un nouveau trajet avec un autre mode de transport par exemple
+12. Aller voir dans l'agenda puis sur la page d'accueil pour voir si le trajet est bien ajouté
 
 # Questions pour les testeurs de notre application
+
+* L'application est-elle agréable à utiliser ?
+* L'utilisation de l'application est-elle suffisamment intuitive ?
+* Trouveriez-vous ça utile de pouvoir filtrer les itinéraires proposés ?
+* Le format de l'agenda vous plaît-il ? et pourquoi ?
+* Combien de temps avant le rendez-vous aimeriez-vous recevoir la notification de l'application ?
