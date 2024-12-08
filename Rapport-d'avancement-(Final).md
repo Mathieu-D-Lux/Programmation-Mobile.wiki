@@ -54,5 +54,5 @@
 
 * Demande d'autorisation aux notifications lors de l'ajout d'un trajet
 * Dans la page Paramètres, redirection vers les paramètres système des autorisations de l'application
-* Pouvoir filtrer les itinéraires proposés par la durée, la distance, etc...
-* Recevoir une notification de l'application 30 minutes ou 1 heure avant l'heure de départ calculée par l'API
+* Pouvoir filtrer les itinéraires proposés par la durée, la distance et l'heure d'arrivée
+* Recevoir une notification de l'application 1 heure avant l'heure de départ
