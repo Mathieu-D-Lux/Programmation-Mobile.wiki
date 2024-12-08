@@ -1,5 +1,3 @@
-## Tests d'utilisabilité
-
 # Résultats du SEQ
 
 ![Scores SEQ obtenus à chaque tâche](https://github.com/user-attachments/assets/dc6c9f6c-c1a1-4f8f-a79f-772d78cf03e6)
