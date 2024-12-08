@@ -40,6 +40,7 @@
 * Gérer les fréquences du trajet ajouté à l'agenda (quotidien, hebdomadaire, mensuel)
 * Pouvoir enregistrer plusieurs moyens de transport en tant que favoris
 * Entrer une adresse de départ différente de la position actuelle lors de l'ajout d'un trajet
+* Lors de l'auto-complétion d'adresse, prioriser les adresses les plus proches de soi.
 
 # Évolutions du projet depuis la présentation du concept
 
