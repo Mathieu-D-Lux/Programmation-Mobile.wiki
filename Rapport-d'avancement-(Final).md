@@ -57,5 +57,6 @@
 * Pouvoir filtrer les itinéraires proposés par la durée, la distance et l'heure d'arrivée
 * Recevoir une notification de l'application 1 heure avant l'heure de départ
 * Les trajets ajoutés sont sauvegardés lorsque l'utilisateur quitte l'application
-* Mode de transport par défaut de l'utilisateur sauvegardé dans la page d'ajout de trajets
+* Mode de transport par défaut de l'utilisateur sauvegardé dans la page d'ajout d'un trajet
+* Date actuelle par défaut dans la page d'ajout d'un trajet
 * Ajout d'un icône pour l'application
