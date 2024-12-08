@@ -1,15 +1,22 @@
+## Tests d'utilisabilité
 
+# Résultats du SEQ
 
-Décrivez les résultats de vos tests d'utilisabilité, ces derniers doivent inclure des figures (graphiques) des données quantitatives (ex., scores des questionnaires standardisés, taux d'accomplissements des tâches...)
-
-Résultats du SEQ : 20 13 19 12
 ![Scores SEQ obtenus à chaque tâche](https://github.com/user-attachments/assets/dc6c9f6c-c1a1-4f8f-a79f-772d78cf03e6)
-Deux personnes ont trouvé que l'application était facile a utiliser, mais pas deux autres personnes qui ont trouvé l'utilisation assez difficile.
+![Moyenne des scores SEQ obtenus à chaque tâche](https://github.com/user-attachments/assets/60823090-d899-4c3b-ba32-874995b153ee)
 
-Résultats du System Usability Scale (SUS) : 82,5 75 85 42,5
-La plupart des personnes ont donné un bon score en répondant aux questions, mais une personne n'a pas apprécié l'utilisabilité de l'application
+Deux personnes ont trouvé que l'application était facile à utiliser, tandis que deux autres personnes ont trouvé l'utilisation assez difficile.
 
-Questions posées aux participants : 
+# Résultats du SUS
+
+![Scores SUS obtenus pour chaque individu](https://github.com/user-attachments/assets/56d2ad99-721a-4d1d-8a9b-71a0e26b5de0)
+
+La moyenne des résultats est à **71,25**.
+L'application fonctionne bien, la plupart des personnes ont donné un bon score en répondant aux questions, mais des perspectives d'amélioration sont envisageables.
+
+# Résumé des données qualitatives
+
+Lors du test de notre application OnTimeGo, nous avons posés les questions suivantes aux participants : 
 * L'application est-elle agréable à utiliser ? --> Trois personne ont répondu oui, mais pas la quatrième personne
 * L'utilisation de l'application est-elle suffisamment intuitive ? --> Les utilisateurs ont tous répondu oui
 * Trouveriez-vous ça utile de pouvoir filtrer les itinéraires proposés ? --> Les utilisateurs ont tous répondu oui
