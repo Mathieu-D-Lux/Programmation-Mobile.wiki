@@ -58,3 +58,4 @@
 * Recevoir une notification de l'application 1 heure avant l'heure de départ
 * Les trajets ajoutés sont sauvegardés lorsque l'utilisateur quitte l'application
 * Mode de transport par défaut de l'utilisateur sauvegardé dans la page d'ajout de trajets
+* Ajout d'un icône pour l'application
