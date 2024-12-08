@@ -38,6 +38,8 @@
 * Pouvoir actualiser dans la barre supérieure de l'application
 * Thème, couleurs et polices pour rendre l'application plus esthétique
 * Gérer les fréquences du trajet ajouté à l'agenda (quotidien, hebdomadaire, mensuel)
+* Pouvoir enregistrer plusieurs moyens de transport en tant que favoris
+* Entrer une adresse de départ différente de la position actuelle lors de l'ajout d'un trajet
 
 # Évolutions du projet depuis la présentation du concept
 
