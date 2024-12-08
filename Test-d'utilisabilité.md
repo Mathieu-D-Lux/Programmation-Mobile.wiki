@@ -3,6 +3,7 @@
 Décrivez les résultats de vos tests d'utilisabilité, ces derniers doivent inclure des figures (graphiques) des données quantitatives (ex., scores des questionnaires standardisés, taux d'accomplissements des tâches...)
 
 Résultats du SEQ : 20 13 19 12
+![Scores SEQ obtenus à chaque tâche](https://github.com/user-attachments/assets/dc6c9f6c-c1a1-4f8f-a79f-772d78cf03e6)
 Deux personnes ont trouvé que l'application était facile a utiliser, mais pas deux autres personnes qui ont trouvé l'utilisation assez difficile.
 
 Résultats du System Usability Scale (SUS) : 82,5 75 85 42,5
