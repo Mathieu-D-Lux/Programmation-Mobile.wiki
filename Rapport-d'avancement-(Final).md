@@ -31,12 +31,12 @@
 * Propositions de différents itinéraires au moment de la recherche
 * Ajout de l'itinéraire sélectionné dans l'agenda et sur la page d'accueil
 
-# Fonctionnalités à implémenter
+# Fonctionnalités à implémenter (idéalement)
 
 * Après avoir sélectionné une date sur l'agenda, faire apparaître un bouton + qui mène à la page d'ajout d'un trajet avec la date sauvegardée
 * Mettre en valeur les jours de l'agenda où il y a des événements
-* Pouvoir actualiser dans la barre supérieure de l'application (?)
-* Thème, couleurs et polices de l'application
+* Pouvoir actualiser dans la barre supérieure de l'application
+* Thème, couleurs et polices pour rendre l'application plus esthétique
 * Gérer les fréquences du trajet ajouté à l'agenda (quotidien, hebdomadaire, mensuel)
 
 # Évolutions du projet depuis la présentation du concept
