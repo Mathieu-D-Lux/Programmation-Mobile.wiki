@@ -36,15 +36,15 @@
 * Afficher l'agenda au format hebdomadaire pour faciliter la lecture de celui-ci
 * Possibilité de donner un nom aux itinéraires
 * Possibilité de cliquer sur un itinéraire dans l'agenda pour en savoir plus
+* Thème, couleurs et polices pour rendre l'application plus esthétique
+* Lors de l'auto-complétion d'adresse, prioriser les adresses les plus proches de soi.
 
 # Fonctionnalités à implémenter (idéalement)
 
 * Après avoir sélectionné une date sur l'agenda, faire apparaître un bouton + qui mène à la page d'ajout d'un trajet avec la date sauvegardée
 * Pouvoir actualiser dans la barre supérieure de l'application
-* Thème, couleurs et polices pour rendre l'application plus esthétique
 * Pouvoir enregistrer plusieurs moyens de transport en tant que favoris
 * Entrer une adresse de départ différente de la position actuelle lors de l'ajout d'un trajet
-* Lors de l'auto-complétion d'adresse, prioriser les adresses les plus proches de soi.
 
 # Évolutions du projet depuis la présentation du concept
 
