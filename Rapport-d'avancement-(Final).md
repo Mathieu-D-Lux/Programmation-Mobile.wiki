@@ -46,6 +46,16 @@
 * Pouvoir actualiser dans la barre supérieure de l'application
 * Pouvoir enregistrer plusieurs moyens de transport en tant que favoris
 
+# Étapes de configuration
+
+* Cloner le dépôt Github `git clone https://github.com/Luxioos/Programmation-Mobile.git`
+* Ouvrir le projet dans Android Studio
+* Installe les composants requis si ce n'est pas fait : Gradle, Android SDK, Plugin Android
+* Une fois les fichiers gradle détectés, cliquer sur `Sync Now` pour synchroniser les fichiers gradle
+* Ajouter une clé API Google Maps dans la fonction getRoutes de AddTripScreen.kt, dans la fonction geocodeAddress de AddTripScreen.kt, dans le Manifest, dans la fonction getRoutes de FrequencyManager.kt et dans la fonction fetchAddressSuggestions de SettingsScreen.kt.
+* Utiliser un émulateur ne fonctionnera pas car ils n'ont pas de localisation, étant donné que c'est le principe même de notre application
+* Cependant, il suffit de RUN le projet sur un appareil mobile réel connecté à Android Studio et l'application se lancera
+
 # Évolutions du projet depuis la présentation du concept
 
 * Plusieurs choix d'itinéraires au moment de l'ajout d'un trajet
